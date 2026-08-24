@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { Plane, AlertOctagon, ShieldAlert, Sparkles, Loader2, AlertCircle, Building2, HelpCircle, Lock } from 'lucide-react';
+import { apiUrl } from '../api';
 import RiskScoreCard from './RiskScoreCard';
 
 const SAMPLE_INTL_JOBS = [
@@ -78,7 +79,7 @@ export default function IntlJobVerifier({ onExport }) {
     setLoading(true);
 
     try {
-      const response = await fetch('/api/verify/international-job', {
+      const response = await fetch(apiUrl('/api/verify/international-job'), {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({

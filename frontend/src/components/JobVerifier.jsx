@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { Briefcase, Building, Mail, Phone, DollarSign, AlertTriangle, Sparkles, Loader2, AlertCircle, CheckSquare } from 'lucide-react';
+import { apiUrl } from '../api';
 import RiskScoreCard from './RiskScoreCard';
 
 const SAMPLE_JOBS = [
@@ -63,7 +64,7 @@ export default function JobVerifier({ onExport }) {
     setLoading(true);
 
     try {
-      const response = await fetch('/api/verify/job', {
+      const response = await fetch(apiUrl('/api/verify/job'), {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({

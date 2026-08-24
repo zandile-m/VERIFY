@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { Phone, Building, AlertCircle, Loader2, Sparkles, HelpCircle } from 'lucide-react';
+import { apiUrl } from '../api';
 import RiskScoreCard from './RiskScoreCard';
 
 const SAMPLE_PRESETS = [
@@ -41,7 +42,7 @@ export default function PhoneVerifier({ onExport }) {
     setLoading(true);
 
     try {
-      const response = await fetch('/api/verify/phone', {
+      const response = await fetch(apiUrl('/api/verify/phone'), {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({

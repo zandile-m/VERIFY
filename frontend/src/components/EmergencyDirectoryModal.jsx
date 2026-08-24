@@ -1,12 +1,13 @@
 import React, { useState, useEffect } from 'react';
 import { PhoneCall, ShieldAlert, Globe, Mail, X, ExternalLink } from 'lucide-react';
+import { apiUrl } from '../api';
 
 export default function EmergencyDirectoryModal({ isOpen, onClose }) {
   const [authorities, setAuthorities] = useState([]);
 
   useEffect(() => {
     if (isOpen) {
-      fetch('/api/directory/authorities')
+      fetch(apiUrl('/api/directory/authorities'))
         .then(res => res.json())
         .then(data => {
           setAuthorities(data.emergency_hotlines || []);

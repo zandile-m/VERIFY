@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { Globe, ShieldAlert, Sparkles, Loader2, AlertCircle, ExternalLink, HelpCircle } from 'lucide-react';
+import { apiUrl } from '../api';
 import RiskScoreCard from './RiskScoreCard';
 
 const SAMPLE_URLS = [
@@ -42,7 +43,7 @@ export default function UrlVerifier({ onExport }) {
     setLoading(true);
 
     try {
-      const response = await fetch('/api/verify/url', {
+      const response = await fetch(apiUrl('/api/verify/url'), {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({

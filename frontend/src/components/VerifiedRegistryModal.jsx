@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { Building2, Search, ExternalLink, Phone, CheckCircle2, X } from 'lucide-react';
+import { apiUrl } from '../api';
 
 export default function VerifiedRegistryModal({ isOpen, onClose }) {
   const [data, setData] = useState({ banks: [], government_entities: [], telecoms: [] });
@@ -8,7 +9,7 @@ export default function VerifiedRegistryModal({ isOpen, onClose }) {
 
   useEffect(() => {
     if (isOpen) {
-      fetch('/api/directory/verified-entities')
+      fetch(apiUrl('/api/directory/verified-entities'))
         .then(res => res.json())
         .then(d => setData(d))
         .catch(err => console.error("Error loading verified entities", err));

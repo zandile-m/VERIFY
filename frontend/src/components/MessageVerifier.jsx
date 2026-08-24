@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { MessageSquare, Upload, Image as ImageIcon, Sparkles, Loader2, AlertCircle, FileText, X } from 'lucide-react';
+import { apiUrl } from '../api';
 import RiskScoreCard from './RiskScoreCard';
 
 const SAMPLE_MESSAGES = [
@@ -79,7 +80,7 @@ export default function MessageVerifier({ onExport }) {
         if (senderId) formData.append('sender_identifier', senderId);
         if (messageText) formData.append('fallback_text', messageText);
 
-        const response = await fetch('/api/verify/message-ocr', {
+        const response = await fetch(apiUrl('/api/verify/message-ocr'), {
           method: 'POST',
           body: formData
         });
@@ -89,7 +90,7 @@ export default function MessageVerifier({ onExport }) {
         setResult(data);
       } else {
         // Plain text API
-        const response = await fetch('/api/verify/message', {
+        const response = await fetch(apiUrl('/api/verify/message'), {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({

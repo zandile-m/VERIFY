@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { Shield, Plus, Search, ThumbsUp, MapPin, Clock, AlertTriangle, CheckCircle, Loader2 } from 'lucide-react';
+import { apiUrl } from '../api';
 
 export default function CommunityReports() {
   const [reports, setReports] = useState([]);
@@ -19,7 +20,7 @@ export default function CommunityReports() {
   const fetchReports = async () => {
     try {
       setLoading(true);
-      const res = await fetch('/api/reports');
+      const res = await fetch(apiUrl('/api/reports'));
       if (res.ok) {
         const data = await res.json();
         setReports(data);
@@ -43,7 +44,7 @@ export default function CommunityReports() {
     }
     try {
       setLoading(true);
-      const res = await fetch(`/api/reports/search?q=${encodeURIComponent(searchQuery)}`);
+      const res = await fetch(apiUrl(`/api/reports/search?q=${encodeURIComponent(searchQuery)}`));
       if (res.ok) {
         const data = await res.json();
         setReports(data);
@@ -61,7 +62,7 @@ export default function CommunityReports() {
 
     setSubmitting(true);
     try {
-      const res = await fetch('/api/reports', {
+      const res = await fetch(apiUrl('/api/reports'), {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
