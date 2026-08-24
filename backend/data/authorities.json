@@ -1,0 +1,51 @@
+{
+  "emergency_hotlines": [
+    {
+      "name": "South African Police Service (SAPS) Emergency",
+      "phone": "10111",
+      "description": "Immediate criminal response, fraud and human trafficking reporting.",
+      "category": "Law Enforcement"
+    },
+    {
+      "name": "DIRCO Consular Emergency Hotline",
+      "phone": "+27 12 351 1000",
+      "email": "consular@dirco.gov.za",
+      "description": "24/7 assistance for South African citizens in distress or trapped overseas.",
+      "category": "International & Travel Safety"
+    },
+    {
+      "name": "SAFPS (Southern African Fraud Prevention Service)",
+      "phone": "011 867 2234",
+      "website": "https://www.safps.org.za",
+      "email": "safps@safps.org.za",
+      "description": "Free protective registration against identity theft and impersonation fraud.",
+      "category": "Fraud Prevention"
+    },
+    {
+      "name": "SABRIC (SA Banking Risk Information Centre)",
+      "website": "https://www.sabric.co.za",
+      "description": "Banking fraud trends, ATM safety, digital banking incident intelligence.",
+      "category": "Banking Security"
+    },
+    {
+      "name": "National Anti-Corruption & Fraud Hotline",
+      "phone": "0800 701 701",
+      "description": "Report fraudulent public sector officials, fake government tenders.",
+      "category": "Public Integrity"
+    },
+    {
+      "name": "National Human Trafficking Resource Line (South Africa)",
+      "phone": "0800 222 777",
+      "website": "https://0800222777.org.za",
+      "description": "Confidential 24/7 hotline to report suspected trafficking or seek rescue.",
+      "category": "Anti-Trafficking"
+    },
+    {
+      "name": "Cybercrime Reporting (SAPS Cybercrime Division)",
+      "phone": "012 393 1000",
+      "website": "https://www.saps.gov.za",
+      "description": "Official reporting portal for online extortion, ransomware, and digital fraud.",
+      "category": "Cybersecurity"
+    }
+  ]
+}

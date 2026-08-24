@@ -1,0 +1,68 @@
+{
+  "suspicious_tlds": [
+    ".top", ".xyz", ".club", ".work", ".click", ".link", ".buzz", ".vip", 
+    ".rest", ".gq", ".cf", ".tk", ".ml", ".ga", ".cc", ".icu", ".cam", 
+    ".live", ".info", ".online", ".site", ".website", ".space", ".cfd"
+  ],
+  "scam_keywords": {
+    "urgency": [
+      "urgent action required", "account blocked", "account will be suspended", 
+      "immediate verification", "within 24 hours", "unauthorized transaction detected", 
+      "click now to verify", "security alert", "respond immediately", "otp required", 
+      "confirm your pin", "sim swap notice", "last warning"
+    ],
+    "financial_greed": [
+      "guaranteed return", "daily profit", "forex trading bot", "crypto investment double", 
+      "bitcoin multiplier", "rich fast", "zero risk", "instant payout", "won a prize", 
+      "lottery winner", "unclaimed funds", "sarb release fund", "grant approved click here", 
+      "claim inheritance", "mining pool investment"
+    ],
+    "job_scams": [
+      "pay for training", "uniform fee", "visa processing fee", "admin fee required", 
+      "payment before interview", "guaranteed overseas placement", "tourist visa for work", 
+      "send money for medical test", "courier fee for contract", "earn 5000 daily whatsapp typing", 
+      "easy work from home data entry", "no interview required immediate hiring", "hand over passport"
+    ],
+    "impersonation": [
+      "dear customer your debit card", "fnb security team", "capitec verification department", 
+      "standard bank fraud desk", "sars refund department", "sassa relief coordinator", 
+      "eskom recruitment officer"
+    ]
+  },
+  "international_job_red_flags": [
+    {
+      "pattern": "tourist visa for work",
+      "severity": "CRITICAL",
+      "warning": "Traveling on a tourist or visit visa to work abroad is illegal in almost all jurisdictions and is a primary method used by human trafficking syndicates."
+    },
+    {
+      "pattern": "upfront recruitment fee",
+      "severity": "HIGH",
+      "warning": "Under South African and International Labour Organization (ILO) standards, legitimate recruiters cannot charge job seekers recruitment or placement fees."
+    },
+    {
+      "pattern": "passport surrender",
+      "severity": "CRITICAL",
+      "warning": "Any employer or agency stating they will hold your passport upon arrival is a major red flag for forced labor and human trafficking."
+    },
+    {
+      "pattern": "vague destination contract",
+      "severity": "HIGH",
+      "warning": "Failure to provide an official written employment contract in English with specific physical office address and company registration number."
+    },
+    {
+      "pattern": "free email for embassy or agency",
+      "severity": "HIGH",
+      "warning": "Use of generic Gmail/Yahoo/Hotmail addresses for official visa processing, embassy letters, or corporate employment offers."
+    }
+  ],
+  "high_risk_country_notes": {
+    "Cambodia": "DIRCO & ASEAN advisory: High prevalence of fake customer support / crypto scam compound trafficking rings targeting English speakers with tourist visas.",
+    "Myanmar": "DIRCO advisory: Severe alert regarding illegal call-center hubs / human trafficking syndicates near border regions offering high-paying IT/sales jobs.",
+    "Laos": "High risk of cyber scam compounds operating in Special Economic Zones (SEZs) using fake job ads.",
+    "Thailand": "Exercise extreme caution: Legitimate gateway often exploited to transit victims into neighboring border compounds under false remote job pretexts.",
+    "Russia": "DIRCO & SA government advisory: Extreme risk regarding security guard / military contract misrepresentations.",
+    "United Arab Emirates": "Ensure employment visa (not visit/tourist visa) is issued before departure; confirm recruitment agency is DOL registered.",
+    "Saudi Arabia / Qatar / Kuwait": "Ensure attested contract via Department of Employment and Labour; verify domestic worker or technical permits."
+  }
+}

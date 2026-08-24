@@ -1,0 +1,154 @@
+{
+  "banks": [
+    {
+      "name": "Capitec Bank",
+      "official_domains": ["capitecbank.co.za", "capitec.co.za"],
+      "official_phones": ["0860102043", "+27860102043", "0219411377", "+27219411377"],
+      "official_sms_handles": ["CAPITEC", "CapitecBank"],
+      "careers_url": "https://careers.capitecbank.co.za",
+      "notes": "Capitec will NEVER ask for your Remote PIN or OTP over the phone or via email link."
+    },
+    {
+      "name": "Standard Bank South Africa",
+      "official_domains": ["standardbank.co.za", "standardbank.com"],
+      "official_phones": ["0860123000", "+27860123000", "0800020600", "+27800020600"],
+      "official_sms_handles": ["STANBANK", "StandardBank"],
+      "careers_url": "https://careers.standardbank.com",
+      "notes": "Standard Bank fraud department: 0800 020 600."
+    },
+    {
+      "name": "FNB (First National Bank)",
+      "official_domains": ["fnb.co.za", "firstrand.co.za"],
+      "official_phones": ["0875759404", "+27875759404", "0875759406"],
+      "official_sms_handles": ["FNB", "inContact"],
+      "careers_url": "https://www.firstrand.co.za/careers",
+      "notes": "FNB inContact only notifies; FNB staff never ask for App Smart inContact approvals."
+    },
+    {
+      "name": "Nedbank",
+      "official_domains": ["nedbank.co.za"],
+      "official_phones": ["0860555111", "+27860555111", "0800110929"],
+      "official_sms_handles": ["Nedbank"],
+      "careers_url": "https://jobs.nedbank.co.za",
+      "notes": "Nedbank fraud prevention number: 0800 110 929."
+    },
+    {
+      "name": "Absa Bank",
+      "official_domains": ["absa.co.za", "absa.africa"],
+      "official_phones": ["0860040302", "+27860040302", "0800567567"],
+      "official_sms_handles": ["Absa"],
+      "careers_url": "https://www.absa.africa/absaafrica/careers",
+      "notes": "Absa Fraud hotline: 0800 567 567."
+    },
+    {
+      "name": "Discovery Bank",
+      "official_domains": ["discovery.co.za"],
+      "official_phones": ["0800079697", "+27800079697"],
+      "official_sms_handles": ["Discovery"],
+      "careers_url": "https://www.discovery.co.za/corporate/careers",
+      "notes": "Discovery Bank fraud reporting: 0800 07 96 97."
+    },
+    {
+      "name": "TymeBank",
+      "official_domains": ["tymebank.co.za"],
+      "official_phones": ["0860999119", "+27860999119"],
+      "official_sms_handles": ["TymeBank"],
+      "careers_url": "https://www.tymebank.co.za/careers",
+      "notes": "TymeBank operates digitally; beware of physical stand scammers."
+    },
+    {
+      "name": "African Bank",
+      "official_domains": ["africanbank.co.za"],
+      "official_phones": ["0861123456", "+27861123456"],
+      "official_sms_handles": ["AfricanBank"],
+      "careers_url": "https://www.africanbank.co.za/en/home/careers",
+      "notes": "African Bank fraud hotline: 0800 633 632."
+    },
+    {
+      "name": "South African Reserve Bank (SARB)",
+      "official_domains": ["resbank.co.za"],
+      "official_phones": ["0123133911", "+27123133911"],
+      "official_sms_handles": ["SARB"],
+      "careers_url": "https://www.resbank.co.za/en/home/careers",
+      "notes": "SARB NEVER holds individual funds or asks for release fees for inheritances."
+    }
+  ],
+  "government_entities": [
+    {
+      "name": "Department of International Relations and Cooperation (DIRCO)",
+      "official_domains": ["dirco.gov.za"],
+      "official_phones": ["0123511000", "+27123511000", "0123511261"],
+      "careers_url": "https://www.dirco.gov.za/vacancies",
+      "notes": "DIRCO Consular Services handles South Africans stranded overseas or victims of human trafficking."
+    },
+    {
+      "name": "South African Revenue Service (SARS)",
+      "official_domains": ["sars.gov.za"],
+      "official_phones": ["0800007277", "+27800007277"],
+      "official_sms_handles": ["SARS"],
+      "careers_url": "https://www.sars.gov.za/careers",
+      "notes": "SARS NEVER sends emails/SMS with direct links to bank logins or asking for credit card numbers to release tax refunds."
+    },
+    {
+      "name": "SASSA (South African Social Security Agency)",
+      "official_domains": ["sassa.gov.za", "srd.sassa.gov.za"],
+      "official_phones": ["0800601011", "+27800601011"],
+      "careers_url": "https://www.sassa.gov.za/careers",
+      "notes": "SASSA SRD grant appeals are only processed on srd.sassa.gov.za, never on WhatsApp third-party bots charging fees."
+    },
+    {
+      "name": "Department of Employment and Labour",
+      "official_domains": ["labour.gov.za"],
+      "official_phones": ["0860022198", "+27860022198"],
+      "careers_url": "https://www.labour.gov.za/vacancies",
+      "notes": "Public Employment Services (ESSA) registers work seekers for free. In SA it is illegal for employment agencies to charge job seekers recruitment fees."
+    },
+    {
+      "name": "CIPC (Companies and Intellectual Property Commission)",
+      "official_domains": ["cipc.co.za", "bizportal.gov.za"],
+      "official_phones": ["0861002472", "+27861002472"],
+      "careers_url": "https://www.cipc.co.za",
+      "notes": "Official register for all South African companies and closed corporations."
+    },
+    {
+      "name": "Eskom",
+      "official_domains": ["eskom.co.za"],
+      "official_phones": ["0860037566", "+27860037566"],
+      "careers_url": "https://secapps.eskom.co.za/sites/Recruitment",
+      "notes": "Eskom jobs are NEVER advertised via paid WhatsApp groups or Facebook flyers requiring application fees."
+    },
+    {
+      "name": "Transnet",
+      "official_domains": ["transnet.net"],
+      "official_phones": ["0860061015", "+27860061015"],
+      "careers_url": "https://www.transnet.net/Career/Pages/Vacancies.aspx",
+      "notes": "Transnet never requires medical exam or uniform payment upfront."
+    }
+  ],
+  "telecoms": [
+    {
+      "name": "Vodacom",
+      "official_domains": ["vodacom.co.za"],
+      "official_phones": ["082135", "+2782135"],
+      "careers_url": "https://careers.vodacom.com"
+    },
+    {
+      "name": "MTN",
+      "official_domains": ["mtn.co.za"],
+      "official_phones": ["083135", "+2783135"],
+      "careers_url": "https://www.mtn.com/careers"
+    },
+    {
+      "name": "Telkom",
+      "official_domains": ["telkom.co.za"],
+      "official_phones": ["10210", "081180"],
+      "careers_url": "https://www.telkom.co.za/about_us/careers"
+    },
+    {
+      "name": "Cell C",
+      "official_domains": ["cellc.co.za"],
+      "official_phones": ["084135", "+2784135"],
+      "careers_url": "https://www.cellc.co.za/cellc/careers"
+    }
+  ]
+}
